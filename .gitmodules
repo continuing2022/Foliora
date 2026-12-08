@@ -1,0 +1,6 @@
+[submodule "CuproAgent"]
+	path = CuproAgent
+	url = https://github.com/continuing2022/FolioraAgent.git
+[submodule "CuproExpress"]
+	path = CuproExpress
+	url = https://github.com/continuing2022/FolioraExpress.git
